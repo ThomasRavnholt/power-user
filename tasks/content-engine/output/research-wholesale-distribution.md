@@ -1,0 +1,17 @@
+- Theme: Wholesale Distribution
+- Audience: Salgs- eller IT-ansvarlig i grossist/distribution
+- Key facts:
+  - Headless commerce bruger API til at levere data til flere kanaler uden at binde frontend til backend. (https://experienceleague.adobe.com/en/docs/commerce-operations/implementation-playbook/architecture/headless/benefits)
+  - Headless commerce er decoupled arkitektur og bruges ofte til omnichannel-oplevelser. (https://en.wikipedia.org/wiki/Headless_commerce)
+  - PIM hjælper med at strukturere og berige produktdata til flere kanaler. (https://www.b2sell.com/blog/pim-for-b2b-ecommerce)
+- Terminology:
+  - wholesale, inventory availability, product enrichment, data feeds, customer portal
+- Recent updates:
+  - Ingen tema-specifikke nyheder anvendt
+- Writing guidance:
+  - Do: Fremhæv proces, lagerstatus og salgseffektivitet
+  - Don’t: Overfladiske buzzwords
+- Sources consulted:
+  - experienceleague.adobe.com
+  - en.wikipedia.org
+  - b2sell.com

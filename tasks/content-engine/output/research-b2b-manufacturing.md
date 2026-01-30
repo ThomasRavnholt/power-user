@@ -1,0 +1,17 @@
+- Theme: B2B Manufacturing
+- Audience: Digital lead / IT / operations i producerende virksomhed
+- Key facts:
+  - Headless adskiller frontend fra backend og bruger API til at levere data til flere touchpoints. (https://experienceleague.adobe.com/en/docs/commerce-operations/implementation-playbook/architecture/headless/benefits)
+  - Headless giver fleksibilitet til at ændre frontend uden at ændre backend. (https://business.adobe.com/blog/basics/a-complete-guide-to-headless-ecommerce)
+  - PIM fungerer som berigelseslag for tekniske specifikationer og dokumentation, ofte via API-integration med ERP. (https://b2bridge.io/blog/b2b-product-information-management/)
+- Terminology:
+  - ERP, PIM, API-first, headless, master data, product enrichment
+- Recent updates:
+  - Ingen tema-specifikke nyheder anvendt
+- Writing guidance:
+  - Do: Fremhæv stabil drift, datakvalitet og kontrol over produktdata
+  - Don’t: B2C-sprog og hype
+- Sources consulted:
+  - experienceleague.adobe.com
+  - business.adobe.com
+  - b2bridge.io

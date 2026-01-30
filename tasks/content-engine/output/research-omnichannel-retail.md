@@ -1,0 +1,17 @@
+- Theme: Omnichannel Retail
+- Audience: E-commerce manager / digital marketing lead i retail
+- Key facts:
+  - Headless giver hurtigere frontend-iterationer og fleksibilitet via API. (https://business.adobe.com/blog/basics/a-complete-guide-to-headless-ecommerce)
+  - Headless commerce er decoupled arkitektur hvor frontend og backend kan skiftes uafhængigt. (https://en.wikipedia.org/wiki/Headless_commerce)
+  - Commerce-løsninger kan levere konsistens på tværs af kanaler ved at centralisere data. (https://experienceleague.adobe.com/en/docs/commerce-operations/implementation-playbook/architecture/headless/benefits)
+- Terminology:
+  - omnichannel, campaign velocity, API, push notifications, decoupled
+- Recent updates:
+  - Ingen tema-specifikke nyheder anvendt
+- Writing guidance:
+  - Do: Fokus på speed-to-market og konsistens på tværs af kanaler
+  - Don’t: Dybe ERP-detaljer
+- Sources consulted:
+  - business.adobe.com
+  - experienceleague.adobe.com
+  - en.wikipedia.org
